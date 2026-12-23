@@ -120,10 +120,15 @@ shasum -a 256 Planner_0.4.5_aarch64.dmg
 
 ## 개발
 
+사전 요구 사항: Node.js, Rust(Cargo, `edition = "2021"`), macOS 환경(Tauri 2 앱·DMG 번들 빌드용).
+
 ```bash
 npm install
-npm run dev                  # 실행
-npm run release -- 0.4.5     # 버전을 올리고 태그 푸시 → GitHub Actions가 dmg 빌드
+npm run dev                  # 개발 모드 실행 (tauri dev)
+npm run build                # 로컬 .app · .dmg 번들 빌드 (tauri build, ad-hoc 서명)
+npm run release -- 0.4.10    # 버전을 올리고 태그 푸시 → GitHub Actions가 dmg 빌드
 ```
+
+릴리스 빌드의 기본 타깃은 `app`·`dmg`이며, 프런트엔드 정적 파일은 `src/`에서 바로 불러옵니다.
 
 Tauri 2 · Vanilla JS · Rust · [MIT License](LICENSE)
