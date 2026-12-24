@@ -61,10 +61,10 @@ Planner는 이 저장소의 Releases 페이지에서만 다운로드하세요. �
 
 ```bash
 # 이 저장소의 소스 코드로 GitHub Actions에서 빌드됐는지 확인
-gh attestation verify Planner_0.4.5_aarch64.dmg -R jiin-jung/planner
+gh attestation verify Planner_0.4.10_aarch64.dmg -R jiin-jung/planner
 
 # 또는 같은 릴리스의 SHA256SUMS.txt와 해시 비교
-shasum -a 256 Planner_0.4.5_aarch64.dmg
+shasum -a 256 Planner_0.4.10_aarch64.dmg
 ```
 
 ## 최초 실행
