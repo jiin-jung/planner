@@ -125,8 +125,9 @@ shasum -a 256 Planner_0.4.10_aarch64.dmg
 ```bash
 npm install
 npm run dev                  # 개발 모드 실행 (tauri dev)
+node tests/editor.cjs        # 편집·병합 로직 테스트 실행
 npm run build                # 로컬 .app · .dmg 번들 빌드 (tauri build, ad-hoc 서명)
-npm run release -- 0.4.10    # 버전을 올리고 태그 푸시 → GitHub Actions가 dmg 빌드
+npm run release -- 0.4.11    # 버전을 올리고 태그 푸시 → GitHub Actions가 dmg 빌드
 ```
 
 릴리스 빌드의 기본 타깃은 `app`·`dmg`이며, 프런트엔드 정적 파일은 `src/`에서 바로 불러옵니다.
